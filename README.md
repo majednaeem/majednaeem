@@ -60,13 +60,8 @@ My interests include:
 </p>
 
 ### CAD & 3D Design
-
-<p>
-<img src="https://skillicons.dev/icons?i=solidworks"/>
-</p>
-
 - SolidWorks
-- Fusion 360
+
 
 ### Development Tools
 
@@ -108,38 +103,17 @@ PlatformIO • Arduino IDE
 
 ---
 
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=majednaeem&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majednaeem&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=majednaeem&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 
 # 🌐 Connect With Me
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/majednaeem">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/majedul-islam-naeem?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://majednaeem.github.io/naeem-portfolio/">
@@ -150,12 +124,6 @@ PlatformIO • Arduino IDE
 
 ---
 
-# 💡 Quote
 
-<div align="center">
-
-> **"Engineering is not just about building machines—it's about creating intelligent solutions that improve lives."**
-
-⭐ *Always learning, always building, always innovating.*
 
 </div>
