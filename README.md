@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Final-year+EEE+student;Building+Nishwas%3A+contactless+newborn+vital+monitor;ESP32+%7C+mmWave+Radar+%7C+BLE+%7C+IoT;Robotics+competitor+and+mentor;PCB+design+%26+TinyML" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Embedded+Systems+Engineer;Robotics+Researcher;ESP32+%7C+Raspberry+Pi+Developer;PCB+Designer;TinyML+%26+Edge+AI+Developer;Open+Source+Contributor;Building+Smart+Embedded+Solutions" alt="Typing intro"/>
 </p>
 
 <p align="center">
