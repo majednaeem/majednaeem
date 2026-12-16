@@ -120,7 +120,7 @@ in robotics competitions, both as a competitor and as a mentor.
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=majednaeem&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majednaeem&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majednaeem&layout=compact&hide_border=true&theme=tokyonight&exclude_repo=naeem-portfolio,Srihatta-website,component-square&custom_title=Languages%20in%20hardware%20projects" alt="Top languages"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=majednaeem&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
